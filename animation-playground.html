@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Ensures that the text characters are displayed properly -->
+    <meta charset="UTF-8" />
+
+    <!-- Properly sizes content across different browser window sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--
+      The site title displayed in the browser tab.
+      Also used for Search Engine Optimization (SEO),
+      Google results, and accessibility tools/screen readers.
+    -->
+    <title>Transition Basics | W12 - Transitions & Animations</title>
+
+    <!-- Loads custom supporting CSS stylesheet(s) -->
+    <link rel="stylesheet" href="./css/main.css" />
+
+    <!-- Loads lesson specific CSS stylesheet -->
+    <link rel="stylesheet" href="./css/animation-playground-complete.css" />
+
+    <!-- Loads Favicon -->
+    <link rel="shortcut icon" href="favicon.ico" />
+
+    <!-- Loads custom JavaScript file -->
+    <script src="./js/main.js"></script>
+  </head>
+  <body id="page">
+    <!--
+      Accessibility feature that allows users to
+      quickly skip to key areas on the page.
+    -->
+    <ul class="skip-links">
+      <li>
+        <a class="skip-links__link" href="#nav">Skip to site navigation</a>
+      </li>
+      <li>
+        <a class="skip-links__link" href="#main">Skip to main content</a>
+      </li>
+    </ul>
+
+    <!--
+      Main site header. Features our site logo and navigation.
+    -->
+    <header class="navbar">
+      <div class="container">
+        <strong class="navbar__headline">
+          <a href="./" class="navbar__logo">
+            <span class="navbar__week">Week 12</span>
+            <span class="navbar__title">Transitions &amp; Animations</span>
+          </a>
+        </strong>
+        <button class="navbar__toggle" aria-label="Click to open mobile navigation">
+          <span class="navbar__tog navbar__tog--top"></span>
+          <span class="navbar__tog navbar__tog--middle"></span>
+          <span class="navbar__tog navbar__tog--bottom"></span>
+        </button>
+        <nav id="nav" class="navbar__nav">
+          <ul class="navbar__list">
+            <li>
+              <a href="./transition-basics.html" class="navbar__link"> Transition Basics </a>
+            </li>
+            <li>
+              <a href="./transition-playground.html" class="navbar__link"> Transition Playground </a>
+            </li>
+            <li>
+              <a href="./animation-basics.html" class="navbar__link"> Animation Basics </a>
+            </li>
+            <li>
+              <a href="./animation-playground.html" class="navbar__link" aria-current="page"> Animation Playground </a>
+            </li>
+            <li>
+              <a href="./animation-svg.html" class="navbar__link"> Animation SVG </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!--
+      The main contains ALL of the content unique to this page.
+      Every page MUST have exactly one `main` that is a direct child of `body`.
+    -->
+    <main id="main">
+      <!-- 
+        ====================================================
+        ============== TUTORIAL CONTENT START ==============
+        ====================================================
+      -->
+
+      <header class="banner banner--hero">
+        <div class="container">
+          <div class="container--text">
+            <h1 class="banner__headline">Animation Playground</h1>
+            <p class="banner__byline">Let's use animations in some fun practical methods.</p>
+            <a href="#" class="btn" aria-label="Learn more about CSS animation!"> Learn More </a>
+          </div>
+        </div>
+      </header>
+
+      <section>
+        <div class="container">
+          <h2>Loaders</h2>
+
+          <div class="loader loader--grow">
+            <div class="loader__circle"></div>
+            <div class="loader__circle loader__circle--delayed"></div>
+          </div>
+
+          <div class="loader loader--circle">
+            <svg class="loader__spinner" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+              <circle cx="36" cy="36" r="32" stroke-miterlimit="10" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- 
+        ====================================================
+        =============== TUTORIAL CONTENT END ===============
+        ====================================================
+      -->
+    </main>
+
+    <!--
+      Site footer. Contains site logo and legal info.
+      
+      Could also contain other concluding information such
+      as repeating the navigation, contact info, and more.
+    -->
+    <footer class="footer">
+      <div class="container container--grid">
+        <div class="footer__column">
+          <a href="./" class="footer__logo">
+            <span class="footer__week">Week 12</span>
+            <span class="footer__title">Forms &amp; Tables</span>
+          </a>
+        </div>
+
+        <div class="footer__column footer__column--legal">
+          <small>
+            Created for
+            <a href="https://mad9013.vercel.app/">MAD9013 course</a> and free for any use.
+          </small>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Accessibility feature: return to top button -->
+    <a href="#page" class="to-top">To Top</a>
+
+    <!--
+      Adds a layer when the mobile navigation is open that
+      allows users to click to the side and auto close the nav
+    -->
+    <div class="click-to-close"></div>
+  </body>
+</html>
